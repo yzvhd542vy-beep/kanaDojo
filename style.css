@@ -4,3 +4,70 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,"Noto San
 @media(max-width:1050px){.main{padding:0 25px 30px}.sidebar{width:220px}.main{margin-left:220px}.levels-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:760px){.sidebar{transform:translateX(-100%);transition:transform .2s;width:260px;box-shadow:var(--shadow)}.sidebar.open{transform:translateX(0)}.main{margin-left:0;padding:0 17px 25px}.topbar{height:62px;margin-bottom:25px}.mobile-menu{display:block}.breadcrumb{margin-right:auto;margin-left:12px;font-size:10px}.today{display:none}.welcome-kanji{display:none}.welcome-row h1{font-size:29px}.stats-grid{grid-template-columns:1fr;gap:9px}.stat-card{padding:13px}.stat-card strong{font-size:21px}.content-grid{grid-template-columns:1fr}.levels-grid{grid-template-columns:1fr 1fr}.lesson-grid{grid-template-columns:1fr 1fr}.panel{padding:17px}.page-heading h1{font-size:29px}.toolbar input[type=search]{min-width:100%;}.study-symbol{font-size:90px}.study-card,.quiz-card{padding:18px}.avatar{width:31px;height:31px}}
 @media(max-width:420px){.lesson-grid{grid-template-columns:1fr}.levels-grid{gap:8px}.level-card{padding:12px}.level-card h3{font-size:12px}.level-card p{font-size:9px}.choices{grid-template-columns:1fr 1fr}.welcome-row h1{font-size:26px}}
+
+
+/* KANJI ACADEMY v2 — readability and visual hierarchy */
+:root{--bg:#080f20;--sidebar:#0d1730;--panel:#142342;--panel2:#1b2d50;--line:#30466d;--text:#f4f7ff;--muted:#b2bfd5;--accent:#8d7cff;--accent2:#6958f2;--green:#45c99a;--amber:#f1bd68;--shadow:0 16px 42px #02081770}
+body{font-size:16px;line-height:1.7}
+.sidebar{padding:28px 20px}
+.brand strong{font-size:16px}.brand small{font-size:11px}
+.side-label,.eyebrow{font-size:12px;letter-spacing:1.7px}
+.nav-item{font-size:15px;padding:14px 14px}.nav-item span{font-size:20px}
+.level-pill{font-size:14px}.level-count{font-size:12px}.sidebar-note{font-size:13px}
+.main{padding-left:48px;padding-right:48px}
+.breadcrumb{font-size:14px}.today{font-size:13px}
+.welcome-row h1,.page-heading h1{font-size:clamp(32px,3.2vw,44px)}
+.welcome-row p,.page-heading p{font-size:15px}
+.stat-card{padding:22px}.stat-icon{width:50px;height:50px;font-size:25px}
+.stat-label{font-size:13px}.stat-card strong{font-size:29px}.stat-card small{font-size:12px}
+.panel{padding:25px}.panel h2,.section-title h2{font-size:20px}
+.progress-number strong{font-size:38px}.progress-number span,.progress-foot{font-size:13px}
+.continue-panel h2{font-size:23px}.continue-panel p{font-size:14px}
+.lesson-preview{font-size:13px;padding:13px 15px}.preview-kanji{font-size:30px}
+.primary-btn,.secondary-btn,.outline-btn{font-size:14px;padding:13px 18px}
+.small,.muted.small{font-size:12px}.subtle-tag{font-size:12px;padding:6px 11px}
+.levels-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.level-card{padding:18px}.level-card-top span{font-size:24px}.level-card-top b{font-size:10px}
+.level-card h3{font-size:15px}.level-card p{font-size:12px;line-height:1.55;min-height:38px}
+.lesson-grid{gap:17px}.lesson-card{padding:22px}.lesson-card .lesson-no{font-size:12px}
+.lesson-card h3{font-size:18px}.lesson-card p{font-size:13px}.lesson-card .lesson-visual{font-size:31px}
+.lesson-card .lesson-foot{font-size:12px;padding-top:13px}
+.toolbar input[type=search],.toolbar select{font-size:14px;padding:13px 15px}
+.check-filter{font-size:13px}
+table{min-width:940px}th{font-size:12px;padding:16px 14px}
+td{font-size:14px;padding:15px 14px;line-height:1.65}
+td.kanji-cell{font-size:29px}td.reading{font-size:15px}td.meaning{font-size:14px}
+.romaji{display:block;color:#aebee0;font-size:12px;font-style:italic;margin-top:3px}
+.emoji{font-size:25px}
+.data-note{font-size:12px;line-height:1.7}
+.study-card,.quiz-card{max-width:680px;padding:32px}
+.study-symbol{font-size:140px;margin:25px 0 10px;text-shadow:0 10px 35px #8d7cff25}
+.study-hint{font-size:15px;margin-bottom:20px}
+.study-answer{padding:22px;font-size:16px;line-height:2}
+.answer-meaning{font-size:25px;font-weight:800;margin-bottom:12px}
+.reading-line{font-size:17px}.reading-line span{color:#b6c5e3;font-style:italic}
+.example-list{font-size:15px;border-top:1px solid var(--line);margin-top:12px;padding-top:12px}
+.secondary-btn{min-width:190px}
+.quiz-kanji{font-size:116px;margin:25px 0}
+.choice{font-size:15px;padding:16px;min-height:58px}
+.quiz-feedback{font-size:15px;min-height:32px}
+.footer{font-size:11px}
+.light{--bg:#f1f4fb;--sidebar:#fff;--panel:#fff;--panel2:#e8edf8;--line:#d7dfed;--text:#17243b;--muted:#586982}
+.light .romaji,.light .reading-line span{color:#526582}
+@media(max-width:1050px){.main{padding:0 25px 30px}.levels-grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:760px){
+ body{font-size:15px}.main{padding:0 17px 25px}
+ .welcome-row h1,.page-heading h1{font-size:31px}
+ .stat-label{font-size:13px}.stat-card small{font-size:12px}
+ .levels-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .level-card p{font-size:12px}
+ .lesson-grid{grid-template-columns:1fr 1fr}
+ .panel{padding:19px}.study-card,.quiz-card{padding:20px}
+ .study-symbol{font-size:112px}.quiz-kanji{font-size:100px}
+ .choice{font-size:14px;padding:13px}
+}
+@media(max-width:420px){
+ .lesson-grid{grid-template-columns:1fr}.levels-grid{grid-template-columns:1fr 1fr}
+ .welcome-row h1,.page-heading h1{font-size:28px}
+ .study-symbol{font-size:100px}
+}
