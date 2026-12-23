@@ -1,0 +1,2 @@
+# kanaDojo
+Japanese learning platform 
