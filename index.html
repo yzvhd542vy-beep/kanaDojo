@@ -1,83 +1,131 @@
-漢 Kanji AcademyPERSONAL STUDY SPACE
-СУРАЛЦАХ
-▦ Нүүр хуудас ▤ Хичээлүүд 字 Ханзны сан ◉ Цээжлэх горим ✓ Шалгалт
-ТҮВШИН
-JLPT N5 120 ханз
-Таны хувийн япон хэлний суралцах орон зай.
-☰
-Сургалтын орчин / Нүүр хуудас
-☼
-学
-ТАНЫ СУРАЛЦАХ ОРЧИН
-Өнөөдөр бага багаар, маргааш илүү ихийг.
-Япон хэлний ханзаа системтэйгээр сурч, ахицаа хянаарай.
-日本語学習ノート
-字
-Нийт ханз120N5 сургалтын төлөвлөгөө
-✓
-Цээжилсэн0Тэмдэглэсэн ханз
-◷
-Суралцах явц0%Нийт ахиц
-ТАНЫ АХИЦ
-Суралцах явц
-JLPT N5
-0%нийт ханзнаас
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111827">
+  <title>Kanji Academy — Япон хэлний ханз</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="Kanji Academy нүүр">
+        <span class="brand-mark">漢</span>
+        <span><strong>Kanji Academy</strong><small>PERSONAL STUDY SPACE</small></span>
+      </a>
+      <div class="side-label">СУРАЛЦАХ</div>
+      <nav class="nav">
+        <button class="nav-item active" data-view="dashboard"><span>▦</span> Нүүр хуудас</button>
+        <button class="nav-item" data-view="lessons"><span>▤</span> Хичээлүүд</button>
+        <button class="nav-item" data-view="kanji"><span>字</span> Ханзны сан</button>
+        <button class="nav-item" data-view="study"><span>◉</span> Цээжлэх горим</button>
+        <button class="nav-item" data-view="quiz"><span>✓</span> Шалгалт</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="side-label">ТҮВШИН</div>
+        <div class="level-pill"><span class="level-dot"></span> JLPT N5 <span class="level-count">120 ханз</span></div>
+        <p class="sidebar-note">Таны хувийн япон хэлний суралцах орон зай.</p>
+      </div>
+    </aside>
 
-Эхний ханзаа цээжилж эхлээрэй.0 / 120
-ҮРГЭЛЖЛҮҮЛЭХ
-Эхний хичээл
-Байгаль ба үндсэн элементүүд
-山 川 田10 ханз · N5
-Хичээл рүү очих →
-СУРГАЛТЫН ХӨТӨЛБӨР
-JLPT түвшнүүд
-Дараагийн хувилбарт өргөжүүлнэ
-N5ЭХЭЛСЭН
-Анхан шат
-120 ханз · 12 хичээл
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Цэс">☰</button>
+        <div class="breadcrumb">Сургалтын орчин <span>/</span> <b id="breadcrumbCurrent">Нүүр хуудас</b></div>
+        <div class="top-actions">
+          <span class="today" id="todayLabel"></span>
+          <button class="icon-btn" id="themeToggle" title="Гэрэлтэй / бараан горим">☼</button>
+          <div class="avatar">学</div>
+        </div>
+      </header>
 
-N4УДАХГҮЙ
-Суурь түвшин
-Ханзны сан хараахан нэмэгдээгүй
-N3УДАХГҮЙ
-Дунд түвшин
-Ханзны сан хараахан нэмэгдээгүй
-N2УДАХГҮЙ
-Ахисан түвшин
-Ханзны сан хараахан нэмэгдээгүй
-JLPT N5
-Хичээлүүд
-120 ханзыг 12 хичээлээр судлах төлөвлөгөө.
+      <section class="view active" id="view-dashboard">
+        <div class="welcome-row">
+          <div>
+            <div class="eyebrow">ТАНЫ СУРАЛЦАХ ОРЧИН</div>
+            <h1>Өнөөдөр бага багаар,<br><em>маргааш илүү ихийг.</em></h1>
+            <p class="muted">Япон хэлний ханзаа системтэйгээр сурч, ахицаа хянаарай.</p>
+          </div>
+          <div class="welcome-kanji" aria-hidden="true">日本語<span>学習ノート</span></div>
+        </div>
 
-ЛАВЛАХ САН
-Ханзны сан
-Ханз, уншлага, утга болон жишээ үгээ нэг дороос.
-Бүх хичээл Цээжлээгүй
-№
-Ханз
-Кун дуудлага
-Он дуудлага
-Монгол утга
-Жишээ
-✓
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-icon violet">字</div><div><span class="stat-label">Нийт ханз</span><strong id="totalStat">120</strong><small>N5 сургалтын төлөвлөгөө</small></div></article>
+          <article class="stat-card"><div class="stat-icon green">✓</div><div><span class="stat-label">Цээжилсэн</span><strong id="learnedStat">0</strong><small>Тэмдэглэсэн ханз</small></div></article>
+          <article class="stat-card"><div class="stat-icon amber">◷</div><div><span class="stat-label">Суралцах явц</span><strong id="percentStat">0%</strong><small>Нийт ахиц</small></div></article>
+        </div>
 
-Тайлбар: эхний 10 ханз номын өмнө илгээсэн жагсаалтаас оруулсан. Үлдсэн 110 ханзны мэдээллийг таны номын дарааллаар нэмж бөглөхөөр түр хоосон үлдээв.
-САНАХ ОЙН ДАСГАЛ
-Цээжлэх горим
-Ханзаа хараад утга, уншлагыг өөрөө санаарай.
-1 / 10N5 · Хичээл 01
-山
-Утгыг нь бодоод хариуг нээгээрэй.
+        <div class="content-grid">
+          <section class="panel progress-panel">
+            <div class="panel-heading"><div><div class="eyebrow">ТАНЫ АХИЦ</div><h2>Суралцах явц</h2></div><span class="subtle-tag">JLPT N5</span></div>
+            <div class="progress-number"><strong id="progressBig">0%</strong><span>нийт ханзнаас</span></div>
+            <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+            <div class="progress-foot"><span id="progressCaption">Эхний ханзаа цээжилж эхлээрэй.</span><b id="progressFraction">0 / 120</b></div>
+          </section>
+          <section class="panel continue-panel">
+            <div class="eyebrow">ҮРГЭЛЖЛҮҮЛЭХ</div>
+            <h2>Эхний хичээл</h2>
+            <p class="muted">Байгаль ба үндсэн элементүүд</p>
+            <div class="lesson-preview"><span class="preview-kanji">山 川 田</span><span>10 ханз · N5</span></div>
+            <button class="primary-btn" id="startLesson">Хичээл рүү очих <span>→</span></button>
+          </section>
+        </div>
 
-Хариуг харах
-← ӨмнөхДараах →
-✓ Цээжилсэн гэж тэмдэглэх
-ӨӨРИЙГӨӨ ШАЛГАХ
-Богино шалгалт
-Эхний 10 ханзаар утгыг нь шалгаарай.
-Асуулт 1 / 10Монгол утгыг сонгоно уу
-山
+        <section class="section-block">
+          <div class="section-title"><div><div class="eyebrow">СУРГАЛТЫН ХӨТӨЛБӨР</div><h2>JLPT түвшнүүд</h2></div><span class="muted small">Дараагийн хувилбарт өргөжүүлнэ</span></div>
+          <div class="levels-grid">
+            <div class="level-card selected"><div class="level-card-top"><span>N5</span><b class="status-live">ЭХЭЛСЭН</b></div><h3>Анхан шат</h3><p>120 ханз · 12 хичээл</p><div class="mini-track"><i id="n5Mini"></i></div></div>
+            <div class="level-card locked"><div class="level-card-top"><span>N4</span><b>УДАХГҮЙ</b></div><h3>Суурь түвшин</h3><p>Ханзны сан хараахан нэмэгдээгүй</p></div>
+            <div class="level-card locked"><div class="level-card-top"><span>N3</span><b>УДАХГҮЙ</b></div><h3>Дунд түвшин</h3><p>Ханзны сан хараахан нэмэгдээгүй</p></div>
+            <div class="level-card locked"><div class="level-card-top"><span>N2</span><b>УДАХГҮЙ</b></div><h3>Ахисан түвшин</h3><p>Ханзны сан хараахан нэмэгдээгүй</p></div>
+            <div class="level-card locked"><div class="level-card-top"><span>N1</span><b>ТӨЛӨВЛӨГӨӨ</b></div><h3>Мэргэжлийн түвшин</h3><p>Хамгийн ахисан шат · удахгүй</p></div>
+          </div>
+        </section>
+      </section>
 
+      <section class="view" id="view-lessons">
+        <div class="page-heading"><div class="eyebrow">JLPT N5</div><h1>Хичээлүүд</h1><p class="muted">N5-аас N1 хүртэл шаталсан сургалтын зам.</p></div>
+        <div class="lesson-grid" id="lessonGrid"></div>
+      </section>
 
-Дараагийн асуулт →
-KANJI ACADEMY · Таны хувийн суралцах орчин
+      <section class="view" id="view-kanji">
+        <div class="page-heading"><div class="eyebrow">ЛАВЛАХ САН</div><h1>Ханзны сан</h1><p class="muted">Зурагт буй ханзнуудыг 11 бүлгээр нь харах боломжтой.</p></div>
+        <div class="toolbar"><input id="searchInput" type="search" placeholder="Ханз, уншлага эсвэл утгаар хайх…"><select id="lessonFilter"><option value="all">Бүх хичээл</option></select><label class="check-filter"><input type="checkbox" id="unlearnedOnly"> Цээжлээгүй</label></div>
+        <div class="table-wrap"><table><thead><tr><th>№</th><th>Ханз</th><th>Кун дуудлага · kana / romaji</th><th>Он дуудлага · kana / romaji</th><th>Монгол утга</th><th>Жишээ</th><th>✓</th></tr></thead><tbody id="kanjiTable"></tbody></table></div>
+        <p class="data-note">Тайлбар: эхний 10 ханз номын өмнө илгээсэн жагсаалтаас оруулсан. Үлдсэн 110 ханзны мэдээллийг таны номын дарааллаар нэмж бөглөхөөр түр хоосон үлдээв.</p>
+      </section>
+
+      <section class="view" id="view-study">
+        <div class="page-heading"><div class="eyebrow">САНАХ ОЙН ДАСГАЛ</div><h1>Цээжлэх горим</h1><p class="muted">Ханзаа хараад утга, уншлагыг өөрөө санаарай.</p></div>
+        <div class="study-card panel">
+          <div class="study-top"><span class="subtle-tag" id="studyCounter">1 / 10</span><span class="muted small">N5 · Хичээл 01</span></div>
+          <div class="study-symbol" id="studySymbol">山</div>
+          <div class="study-hint" id="studyHint">Утгыг нь бодоод хариуг нээгээрэй.</div>
+          <div class="study-answer hidden" id="studyAnswer"></div>
+          <button class="secondary-btn" id="revealBtn">Хариуг харах</button>
+          <div class="study-controls"><button class="outline-btn" id="prevCard">← Өмнөх</button><button class="primary-btn" id="nextCard">Дараах →</button></div>
+          <button class="text-btn" id="markLearned">✓ Цээжилсэн гэж тэмдэглэх</button>
+        </div>
+      </section>
+
+      <section class="view" id="view-quiz">
+        <div class="page-heading"><div class="eyebrow">ӨӨРИЙГӨӨ ШАЛГАХ</div><h1>Богино шалгалт</h1><p class="muted">Эхний 10 ханзаар утгыг нь шалгаарай.</p></div>
+        <div class="quiz-card panel" id="quizCard">
+          <div class="quiz-top"><span class="subtle-tag" id="quizCount">Асуулт 1 / 10</span><span class="muted small">Монгол утгыг сонгоно уу</span></div>
+          <div class="quiz-kanji" id="quizKanji">山</div>
+          <div class="choices" id="quizChoices"></div>
+          <div class="quiz-feedback" id="quizFeedback"></div>
+          <button class="primary-btn" id="nextQuestion" disabled>Дараагийн асуулт →</button>
+        </div>
+      </section>
+
+      <footer class="footer">KANJI ACADEMY <span>·</span> Таны хувийн суралцах орчин</footer>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
